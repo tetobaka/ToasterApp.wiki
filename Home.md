@@ -1,1 +1,1 @@
-Welcome to the ToasterApp wiki!
+Вики проекта социальной сети TOASTER!
